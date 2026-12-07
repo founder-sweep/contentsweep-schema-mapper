@@ -1,6 +1,6 @@
 ---
 name: review-schema-mapping
-description: "Review vendor CSV field correspondences and validate a reusable mapping. Use only when this workflow fits the user's request; review unsupported inputs before proceeding."
+description: "Review a flat vendor-file mapping and make a reusable transform. Preserve exact identifiers and decimals, and stop on structural drift."
 ---
 
 # Schema Mapper

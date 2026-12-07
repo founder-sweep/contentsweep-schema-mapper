@@ -1,13 +1,15 @@
 # Schema Mapper
 
 <!-- contentsweep-proven-capability:begin -->
-**Fully capable of reviewed flat-file vendor mapping, exact-value transformation and compatible reuse with the matching runtime.**
+> Turn this vendor file into a transform we can review and reuse.
 
-Proven reviewed vendor mapping with exact identifiers and decimals, reusable transforms and drift stops. Includes a repeatable local MCP demo.
+Review a flat vendor-file mapping and make a reusable transform. Preserve exact identifiers and decimals, and stop on structural drift.
+
+Flat schemas and documented primitive casts, explicit reviewed business meanings and fingerprint-bound approval. Python 3.12+ and matching 2.0.0b2 runtime; hosted source limit 1 MiB. Local CLI/SDK/MCP and hosted preview/validation are free. Optional hosted approved artifact download is $9 once; no subscription.
 
 The local MCP demo stops unresolved approval, preserves identifier 000401 and decimal 123456789012.123456789, generates a reusable transform, accepts compatible input, and stops structural drift.
 
-[Inspect the result and repeat the demo](https://schema.contentsweep.ai/demos/vendor-mapping) · [Runnable package](demo/README.md) · [Capability and verification details](CAPABILITIES.md)
+[Agent setup](https://schema.contentsweep.ai/integrate) · [Runnable workflow](https://schema.contentsweep.ai/demos/vendor-mapping) · [Recorded output](https://schema.contentsweep.ai/demos/vendor-mapping/expected.json)
 <!-- contentsweep-proven-capability:end -->
 
 
