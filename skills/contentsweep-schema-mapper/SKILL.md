@@ -1,6 +1,6 @@
 ---
 name: review-schema-mapping
-description: "Review a flat vendor-file mapping and make a reusable transform. Preserve exact identifiers and decimals, and stop on structural drift."
+description: "Turn reviewed vendor field decisions into a transform the next delivery can reuse. Review a flat vendor-file mapping and make a reusable transform. Preserve exact identifiers and decimals, and stop on structural drift."
 ---
 
 # Schema Mapper
@@ -42,3 +42,13 @@ After confirmed settlement, download the ZIP immediately in the owning session. 
 A second vendor or changed structural mapping requires a new review. A new hosted artifact has its own $9 purchase; never describe this as funding a reusable wallet. On a lost session, use the product support flow; do not attempt another identity to recover private artifacts.
 
 Guides: https://schema.contentsweep.ai/guides. Free sample: https://schema.contentsweep.ai/sample. Privacy: https://schema.contentsweep.ai/privacy.
+
+<!-- contentsweep-workflow-handoff:begin -->
+
+## Workflow handoff
+
+An approved mapping, a reusable transform, exact-value transformed rows and a drift decision. The transform uses the matching runtime.
+
+[Example inputs, setup and recorded output](https://schema.contentsweep.ai/integrate#workflow-handoff).
+
+<!-- contentsweep-workflow-handoff:end -->
