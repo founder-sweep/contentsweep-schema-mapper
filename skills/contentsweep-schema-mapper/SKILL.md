@@ -51,4 +51,6 @@ An approved mapping, a reusable transform, exact-value transformed rows and a dr
 
 [Example inputs, setup and recorded output](https://schema.contentsweep.ai/integrate#workflow-handoff).
 
+[Open the local quickstart on GitHub](https://github.com/founder-sweep/contentsweep-schema-mapper#one-command-synthetic-handoff)
+
 <!-- contentsweep-workflow-handoff:end -->

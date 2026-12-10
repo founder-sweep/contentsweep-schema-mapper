@@ -33,6 +33,16 @@ Infer a bounded flat CSV/JSON/JSONL schema, propose correspondences to an explic
 
 Names and types do not establish business meaning. Review every correspondence and cast with the vendor. Scores rank candidates; they are not probabilities.
 
+## One-command synthetic handoff
+
+From the example repository, run this with Python 3.12 or later:
+
+```bash
+bash demo/quickstart.sh
+```
+
+The script verifies the wheel and sample files, installs the free runtime in a new demo directory, and approves the supplied synthetic decisions. The same `handoff.json` produces two transformed deliveries and a receipt for each. Both keep customer ID `000401` and the exact decimal `123456789012.123456789`. Review `drift.json` for the changed header and `transform.py` for the reusable transform.
+
 ## Install
 
 Python **3.12+** is required. From this source checkout:
