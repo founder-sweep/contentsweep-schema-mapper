@@ -132,3 +132,7 @@ Review a vendor mapping without losing identifiers or decimals.
 
 Owned synthetic input, actual recorded output, expected stop cases, checksums, installation and pricing. The page reports native agent verification separately from deterministic MCP checks. Live hosted execution uses your own private credentials and explicit evaluation allowance.
 <!-- contentsweep-product-demo:end -->
+
+## Vendor CSV guide
+
+[Map a vendor CSV without losing leading zeros or exact decimals](docs/map-vendor-csv-exact-values.md) shows how to review field meanings and preserve both kinds of values through a transform.
